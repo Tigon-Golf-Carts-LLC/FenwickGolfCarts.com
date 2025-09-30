@@ -174,6 +174,10 @@ export default function ContactPage() {
                           >
                             {info.value}
                           </a>
+                        ) : info.icon === Phone && info.value.match(/^\d{1,3}-\d{3}-\d{3}-\d{4}$/) ? (
+                          <a href={`tel:${info.value}`} className="text-theme-orange hover:underline">
+                            {info.value}
+                          </a>
                         ) : (
                           <div className="text-gray-900">{info.value}</div>
                         )}
