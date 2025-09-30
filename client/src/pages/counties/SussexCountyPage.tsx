@@ -8,17 +8,17 @@ import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 import { SUSSEX_COUNTY_MUNICIPALITIES } from "@/data/sussexCountyMunicipalities";
 
 export default function SussexCountyPage() {
-  const deweyBeach = SUSSEX_COUNTY_MUNICIPALITIES.find(m => m.slug === 'dewey-beach')!;
+  const fenwickIsland = SUSSEX_COUNTY_MUNICIPALITIES.find(m => m.slug === 'fenwick-island')!;
   const majorTowns = SUSSEX_COUNTY_MUNICIPALITIES.filter(m => 
-    ['dewey-beach', 'rehoboth-beach', 'bethany-beach', 'lewes', 'georgetown', 'milford', 'seaford'].includes(m.slug)
+    ['fenwick-island', 'rehoboth-beach', 'bethany-beach', 'lewes', 'georgetown', 'milford', 'seaford'].includes(m.slug)
   );
   const allTownsAlphabetical = SUSSEX_COUNTY_MUNICIPALITIES.sort((a, b) => a.name.localeCompare(b.name));
 
   const features = [
     {
       icon: <MapPin className="w-6 h-6" />,
-      title: "Dewey Beach Headquarters",
-      description: "Based in Dewey Beach, serving all Sussex County locations with premium golf carts"
+      title: "Fenwick Island Headquarters",
+      description: "Based in Fenwick Island, serving all Sussex County locations with premium golf carts"
     },
     {
       icon: <Truck className="w-6 h-6" />,
@@ -40,10 +40,10 @@ export default function SussexCountyPage() {
   return (
     <>
       <SEOHead 
-        title="Golf Carts for Sale and Rent in Sussex County, Delaware | Dewey Golf Carts"
-        description="Explore golf carts for sale, rentals, and services in Sussex County, Delaware. Serving Dewey Beach, Rehoboth Beach, Bethany Beach, Lewes, and more towns near you."
-        keywords="Sussex County golf carts, Dewey Beach golf carts, Rehoboth Beach golf carts, Delaware golf cart sales, electric golf carts Sussex County"
-        canonicalUrl="https://deweygolfcarts.com/sussex-county-delaware"
+        title="Golf Carts for Sale and Rent in Sussex County, Delaware | Fenwick Golf Carts"
+        description="Explore golf carts for sale, rentals, and services in Sussex County, Delaware. Serving Fenwick Island, Rehoboth Beach, Bethany Beach, Lewes, and more towns near you."
+        keywords="Sussex County golf carts, Fenwick Island golf carts, Rehoboth Beach golf carts, Delaware golf cart sales, electric golf carts Sussex County"
+        canonicalUrl="https://fenwickgolfcarts.com/sussex-county-delaware"
         ogType="website"
       />
 
@@ -55,13 +55,13 @@ export default function SussexCountyPage() {
         >
           <div className="relative max-w-7xl mx-auto text-center z-10">
             <Badge className="bg-theme-orange text-white px-6 py-2 text-lg font-bold mb-6">
-              DEWEY GOLF CARTS
+              FENWICK GOLF CARTS
             </Badge>
             <h1 className="text-5xl md:text-6xl font-bold mb-6">
               Golf Carts for Sale and Rent in Sussex County, Delaware
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
-              Serving Dewey Beach, Rehoboth Beach, Bethany Beach, Lewes, and all 25 towns 
+              Serving Fenwick Island, Rehoboth Beach, Bethany Beach, Lewes, and all 25 towns 
               throughout Sussex County with premium electric golf carts and expert service.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -89,7 +89,7 @@ export default function SussexCountyPage() {
               </h2>
               <div className="max-w-4xl mx-auto">
                 <p className="text-xl text-gray-600 mb-6">
-                  Based in beautiful Dewey Beach, Dewey Golf Carts is Sussex County's trusted source for 
+                  Based in beautiful Fenwick Island, Fenwick Golf Carts is Sussex County's trusted source for 
                   premium electric golf carts. We proudly serve all beach communities and inland towns 
                   throughout Sussex County, Delaware with top-quality DENAGO and EVOLUTION vehicles.
                 </p>
@@ -130,17 +130,17 @@ export default function SussexCountyPage() {
                 OUR MAIN LOCATION
               </Badge>
               <h3 className="text-3xl font-bold mb-4 text-gray-900">
-                Dewey Beach - Our Home Base
+                Fenwick Island - Our Home Base
               </h3>
               <p className="text-lg text-gray-600 mb-6 max-w-3xl mx-auto">
-                Located in the heart of Dewey Beach, our main location serves as the hub for all 
+                Located in beautiful Fenwick Island, our main location serves as the hub for all 
                 Sussex County operations. Whether you're visiting the beach or live year-round, 
                 we're your local golf cart experts.
               </p>
-              <Link href="/sussex-county/dewey-beach">
+              <Link href="/sussex-county/fenwick-island">
                 <Button className="bg-theme-orange hover:bg-orange-600 text-white">
                   <ArrowRight className="w-4 h-4 mr-2" />
-                  Learn More About Dewey Beach Services
+                  Learn More About Fenwick Island Services
                 </Button>
               </Link>
             </div>
