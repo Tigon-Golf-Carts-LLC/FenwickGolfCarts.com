@@ -45,10 +45,10 @@ export function generateSimpleDelawareMapsEmbed(
   municipalityName: string,
   coordinates: DelawareCoordinates
 ): string {
-  // Most reliable method - simple place search for Delaware municipalities
-  const searchQuery = `${municipalityName.trim()}, Delaware`;
-  const encodedQuery = encodeURIComponent(searchQuery);
+  // Use exact coordinates to show the precise location on the map
+  const { lat, lng } = coordinates;
+  const locationLabel = encodeURIComponent(`${municipalityName.trim()}, Delaware`);
   
-  // Using Google Maps place search - most reliable method for Delaware locations
-  return `https://maps.google.com/maps?width=100%25&height=400&hl=en&q=${encodedQuery}&t=&z=14&ie=UTF8&iwloc=&output=embed`;
+  // Using Google Maps with exact coordinates for accurate location display
+  return `https://maps.google.com/maps?width=100%25&height=400&hl=en&q=${lat},${lng}+(${locationLabel})&t=&z=14&ie=UTF8&iwloc=B&output=embed`;
 }

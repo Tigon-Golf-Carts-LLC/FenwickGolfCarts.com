@@ -52,7 +52,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
         pageName="locations"
         h1Text={`${name} Golf Carts`}
         townName={name}
-        canonicalUrl={`https://deweygolfcarts.com${municipality.url}`}
+        canonicalUrl={`https://fenwickgolfcarts.com${municipality.url}`}
         ogType="website"
       />
 
@@ -71,7 +71,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
             </h1>
             <p className="text-xl md:text-2xl mb-8 max-w-4xl mx-auto">
               Premium DENAGO and EVOLUTION electric golf cart sales, rentals, and service 
-              in {name}, Sussex County, Delaware. Your trusted Dewey Golf Carts specialists.
+              in {name}, Sussex County, Delaware. Your trusted Fenwick Golf Carts specialists.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
@@ -154,7 +154,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                       <Mail className="w-5 h-5 text-theme-orange mr-3" />
                       <div>
                         <p className="font-semibold">Email</p>
-                        <p className="text-gray-600">info@deweygolfcarts.com</p>
+                        <p className="text-gray-600">info@fenwickgolfcarts.com</p>
                       </div>
                     </div>
                     <div className="flex items-center">
@@ -233,7 +233,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title={`Map of ${name}, Delaware - Dewey Golf Carts Service Area`}
+                  title={`Map of ${name}, Delaware - Fenwick Golf Carts Service Area`}
                 />
               </div>
             </div>
@@ -247,7 +247,7 @@ export default function LocationPageTemplate({ municipality }: LocationPageProps
               Ready to Get Started in {name}?
             </h2>
             <p className="text-xl mb-8">
-              Contact Dewey Golf Carts today for expert golf cart sales, rentals, and service 
+              Contact Fenwick Golf Carts today for expert golf cart sales, rentals, and service 
               throughout {name} and all Sussex County Delaware.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
