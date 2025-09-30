@@ -9,29 +9,30 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Rehoboth Golf Carts",
-      "description": "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Rehoboth Beach, Lewes, Bethany Beach, and all Delaware beaches.",
-      "url": "https://rehobothgolfcarts.com",
-      "logo": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
-      "image": "https://rehobothgolfcarts.com/attached_assets/Lackawanna County Golf Carts_1753809066045.png",
+      "name": "Fenwick Golf Carts",
+      "description": "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing serving Fenwick Island, Bethany Beach, Rehoboth Beach, and all Delaware beaches.",
+      "url": "https://fenwickgolfcarts.com",
+      "logo": "https://fenwickgolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+      "image": "https://fenwickgolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
       "telephone": "1-844-844-6638",
-      "email": "info@rehobothgolfcarts.com",
+      "email": "info@fenwickgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "123 Golf Cart Lane",
-        "addressLocality": "Rehoboth Beach",
+        "streetAddress": "Fenwick Island",
+        "addressLocality": "Fenwick Island",
         "addressRegion": "DE",
-        "postalCode": "19971",
+        "postalCode": "19944",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "38.7215",
-        "longitude": "-75.0760"
+        "latitude": "38.4604",
+        "longitude": "-75.0535"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",
-        "Sa 09:00-17:00"
+        "Sa 09:00-17:00",
+        "Su 12:00-17:00"
       ],
       "serviceArea": {
         "@type": "AdministrativeArea",
@@ -99,9 +100,9 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "worstRating": "1"
       },
       "sameAs": [
-        "https://www.facebook.com/montcogolfcarts",
-        "https://www.instagram.com/montcogolfcarts",
-        "https://www.linkedin.com/company/montcogolfcarts"
+        "https://www.facebook.com/fenwickgolfcarts",
+        "https://www.instagram.com/fenwickgolfcarts",
+        "https://twitter.com/fenwickgolfcarts"
       ]
     };
 
@@ -112,7 +113,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       structuredData = {
         ...baseStructuredData,
         "@type": "Organization",
-        "foundingDate": "2015",
+        "foundingDate": "2008",
         "numberOfEmployees": "15-25"
       } as any;
     } else if (pageType === "contact") {
@@ -121,7 +122,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "contactPoint": {
           "@type": "ContactPoint",
-          "telephone": "(215) 555-0123",
+          "telephone": "1-844-844-6638",
           "contactType": "customer service",
           "availableLanguage": "English"
         }
@@ -132,7 +133,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "provider": {
           "@type": "Organization",
-          "name": "Lehigh County Golf Carts"
+          "name": "Fenwick Golf Carts"
         }
       } as any;
     }
