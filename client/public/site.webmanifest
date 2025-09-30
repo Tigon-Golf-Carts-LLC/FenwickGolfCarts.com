@@ -4,13 +4,13 @@
   "description": "Sussex County Delaware's premier golf cart dealership serving all beach communities with DENAGO and EVOLUTION electric vehicles",
   "icons": [
     {
-      "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+      "src": "/attached_assets/fenwick golf carts (1)_1759256673808.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+      "src": "/attached_assets/fenwick golf carts (1)_1759256673808.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -32,28 +32,28 @@
       "short_name": "Inventory",
       "description": "Browse our complete DENAGO and EVOLUTION golf cart inventory",
       "url": "/inventory",
-      "icons": [{ "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png", "sizes": "96x96" }]
+      "icons": [{ "src": "/attached_assets/fenwick golf carts (1)_1759256673808.png", "sizes": "96x96" }]
     },
     {
       "name": "Golf Cart Rentals",
       "short_name": "Rentals",
       "description": "Rent golf carts for beach vacation - daily, weekly, seasonal",
       "url": "/rentals",
-      "icons": [{ "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png", "sizes": "96x96" }]
+      "icons": [{ "src": "/attached_assets/fenwick golf carts (1)_1759256673808.png", "sizes": "96x96" }]
     },
     {
       "name": "Contact Us",
       "short_name": "Contact",
       "description": "Get in touch with Fenwick Golf Carts - Sales, rentals, service",
       "url": "/contact",
-      "icons": [{ "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png", "sizes": "96x96" }]
+      "icons": [{ "src": "/attached_assets/fenwick golf carts (1)_1759256673808.png", "sizes": "96x96" }]
     },
     {
       "name": "Sussex County Towns",
       "short_name": "Locations",
       "description": "View golf cart services for all 25 Sussex County municipalities",
       "url": "/sussex-county-delaware",
-      "icons": [{ "src": "/attached_assets/DEWEY GOLF CARTS_1759158944726.png", "sizes": "96x96" }]
+      "icons": [{ "src": "/attached_assets/fenwick golf carts (1)_1759256673808.png", "sizes": "96x96" }]
     }
   ]
 }

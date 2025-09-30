@@ -36,7 +36,7 @@ export default function Navigation() {
           <div className="flex items-center space-x-3">
             <div className="rounded-lg">
               <img 
-                src="/attached_assets/DEWEY GOLF CARTS_1759158944726.png" 
+                src="/attached_assets/fenwick golf carts (1)_1759256673808.png" 
                 alt="Fenwick Golf Carts Logo" 
                 className="h-36 w-36 object-contain"
               />

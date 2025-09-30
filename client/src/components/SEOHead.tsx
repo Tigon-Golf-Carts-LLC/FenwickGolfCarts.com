@@ -56,7 +56,7 @@ export default function SEOHead({
   const title = finalSEO?.title || legacyTitle || "Fenwick Golf Carts - Premier Electric Golf Cart Dealership in Delaware";
   const description = finalSEO?.description || legacyDescription || "Discover premium electric golf carts from Delaware's premier dealership with expert sales, service, and rentals statewide. Call 1-844-844-6638.";
   const keywords = finalSEO?.keywords || legacyKeywords || "golf carts Delaware, electric golf carts, DENAGO golf carts, EVOLUTION golf carts, golf cart sales, golf cart service, golf cart rentals, Fenwick Island golf carts, Sussex County golf carts";
-  const ogImage = finalSEO?.ogImage || legacyOgImage || "/attached_assets/DEWEY GOLF CARTS_1759158944726.png";
+  const ogImage = finalSEO?.ogImage || legacyOgImage || "/attached_assets/fenwick golf carts (1)_1759256673808.png";
   const ogImageWidth = finalSEO?.ogImageWidth || 1200;
   const ogImageHeight = finalSEO?.ogImageHeight || 630;
   useEffect(() => {
@@ -101,23 +101,23 @@ export default function SEOHead({
     // Set favicon
     const existingFavicon = document.querySelector('link[rel="icon"]');
     if (existingFavicon) {
-      existingFavicon.setAttribute("href", "/attached_assets/DEWEY GOLF CARTS_1759158944726.png");
+      existingFavicon.setAttribute("href", "/attached_assets/fenwick golf carts (1)_1759256673808.png");
     } else {
       const favicon = document.createElement("link");
       favicon.rel = "icon";
       favicon.type = "image/png";
-      favicon.href = "/attached_assets/DEWEY GOLF CARTS_1759158944726.png";
+      favicon.href = "/attached_assets/fenwick golf carts (1)_1759256673808.png";
       document.head.appendChild(favicon);
     }
 
     // Set apple touch icon
     const existingAppleIcon = document.querySelector('link[rel="apple-touch-icon"]');
     if (existingAppleIcon) {
-      existingAppleIcon.setAttribute("href", "/attached_assets/DEWEY GOLF CARTS_1759158944726.png");
+      existingAppleIcon.setAttribute("href", "/attached_assets/fenwick golf carts (1)_1759256673808.png");
     } else {
       const appleIcon = document.createElement("link");
       appleIcon.rel = "apple-touch-icon";
-      appleIcon.href = "/attached_assets/DEWEY GOLF CARTS_1759158944726.png";
+      appleIcon.href = "/attached_assets/fenwick golf carts (1)_1759256673808.png";
       document.head.appendChild(appleIcon);
     }
 
@@ -182,7 +182,7 @@ export default function SEOHead({
         "telephone": "1-844-844-6638",
         "email": "info@fenwickgolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://fenwickgolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+        "logo": "https://fenwickgolfcarts.com/attached_assets/fenwick golf carts (1)_1759256673808.png",
         "image": `https://fenwickgolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
