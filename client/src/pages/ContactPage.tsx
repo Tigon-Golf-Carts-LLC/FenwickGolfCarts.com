@@ -74,8 +74,8 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Dewey Golf Carts - Main Location",
-      value: "Coastal Highway, Dewey Beach, DE 19971",
+      label: "Fenwick Golf Carts - Main Location",
+      value: "Coastal Highway, Fenwick Island, DE 19944",
       phone: "1-844-844-6638",
     },
     {
@@ -92,13 +92,13 @@ export default function ContactPage() {
     {
       icon: Mail,
       label: "Email",
-      value: "info@deweygolfcarts.com",
+      value: "info@fenwickgolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "deweygolfcarts.com",
-      link: "https://deweygolfcarts.com",
+      value: "fenwickgolfcarts.com",
+      link: "https://fenwickgolfcarts.com",
     },
   ];
 
@@ -114,8 +114,8 @@ export default function ContactPage() {
         autoGenerate={true}
         pageType="contact"
         pageName="contact"
-        h1Text="Contact Dewey Golf Carts"
-        canonicalUrl="https://deweygolfcarts.com/contact"
+        h1Text="Contact Fenwick Golf Carts"
+        canonicalUrl="https://fenwickgolfcarts.com/contact"
         ogType="website"
       />
 
@@ -124,11 +124,11 @@ export default function ContactPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("contact")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Contact Dewey Golf Carts
+              Contact Fenwick Golf Carts
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Get in touch with our team for sales, service, and support throughout all Sussex County Delaware. 
-              Serving from Dewey Beach to Georgetown. Call us today.
+              Serving from Fenwick Island to Georgetown. Call us today.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:1-844-844-6638">
@@ -137,7 +137,7 @@ export default function ContactPage() {
                   Call 1-844-844-6638
                 </Button>
               </a>
-              <a href="mailto:info@deweygolfcarts.com">
+              <a href="mailto:info@fenwickgolfcarts.com">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
                   <Mail className="w-5 h-5 mr-2" />
                   Email Us
