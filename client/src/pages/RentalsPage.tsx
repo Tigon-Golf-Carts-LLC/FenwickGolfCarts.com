@@ -205,7 +205,7 @@ export default function RentalsPage() {
         pageType="service"
         pageName="rentals"
         h1Text="Golf Cart Rentals in Sussex County Delaware"
-        canonicalUrl="https://deweygolfcarts.com/rentals"
+        canonicalUrl="https://fenwickgolfcarts.com/rentals"
         ogType="website"
       />
 
@@ -217,7 +217,7 @@ export default function RentalsPage() {
               Golf Cart Rentals in Sussex County Delaware
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Rent premium electric golf carts throughout Sussex County Delaware. Perfect for beach vacations, events, and exploring all 25 municipalities from Dewey Beach to Georgetown.
+              Rent premium electric golf carts throughout Sussex County Delaware. Perfect for beach vacations, events, and exploring all 25 municipalities from Fenwick Island to Georgetown.
             </p>
             <a href="tel:1-844-844-6638">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -232,7 +232,7 @@ export default function RentalsPage() {
           <div className="max-w-6xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-8 text-gray-900">
-                Why Choose Dewey Golf Carts Rentals?
+                Why Choose Fenwick Golf Carts Rentals?
               </h2>
             </div>
 
@@ -278,7 +278,7 @@ export default function RentalsPage() {
               Need Help Choosing?
             </h2>
             <p className="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
-              Our friendly Sussex County team is here to help you select the perfect golf cart rental for your beach vacation or special event. Whether exploring Dewey Beach, Rehoboth Beach, or any of our 25 municipalities, we have the right cart at the right price.
+              Our friendly Sussex County team is here to help you select the perfect golf cart rental for your beach vacation or special event. Whether exploring Fenwick Island, Rehoboth Beach, or any of our 25 municipalities, we have the right cart at the right price.
             </p>
             <a href="tel:1-844-844-6638">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
