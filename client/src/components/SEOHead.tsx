@@ -53,9 +53,9 @@ export default function SEOHead({
   }
   
   // Use generated SEO or fallback to legacy props
-  const title = finalSEO?.title || legacyTitle || "Delaware Golf Carts - Premier Electric Golf Cart Dealership";
+  const title = finalSEO?.title || legacyTitle || "Fenwick Golf Carts - Premier Electric Golf Cart Dealership in Delaware";
   const description = finalSEO?.description || legacyDescription || "Discover premium electric golf carts from Delaware's premier dealership with expert sales, service, and rentals statewide. Call 1-844-844-6638.";
-  const keywords = finalSEO?.keywords || legacyKeywords || "golf carts Delaware, electric golf carts, DENAGO golf carts, EVOLUTION golf carts, golf cart sales, golf cart service, golf cart rentals";
+  const keywords = finalSEO?.keywords || legacyKeywords || "golf carts Delaware, electric golf carts, DENAGO golf carts, EVOLUTION golf carts, golf cart sales, golf cart service, golf cart rentals, Fenwick Island golf carts, Sussex County golf carts";
   const ogImage = finalSEO?.ogImage || legacyOgImage || "/attached_assets/DEWEY GOLF CARTS_1759158944726.png";
   const ogImageWidth = finalSEO?.ogImageWidth || 1200;
   const ogImageHeight = finalSEO?.ogImageHeight || 630;
@@ -137,10 +137,10 @@ export default function SEOHead({
     updateOGTag("og:title", title);
     updateOGTag("og:description", description);
     updateOGTag("og:type", ogType);
-    updateOGTag("og:image", ogImage.startsWith('http') ? ogImage : `https://deweygolfcarts.com${ogImage}`);
+    updateOGTag("og:image", ogImage.startsWith('http') ? ogImage : `https://fenwickgolfcarts.com${ogImage}`);
     updateOGTag("og:image:width", ogImageWidth.toString());
     updateOGTag("og:image:height", ogImageHeight.toString());
-    updateOGTag("og:site_name", "Dewey Golf Carts");
+    updateOGTag("og:site_name", "Fenwick Golf Carts");
     updateOGTag("og:locale", "en_US");
     if (canonicalUrl) {
       updateOGTag("og:url", canonicalUrl);
@@ -162,16 +162,16 @@ export default function SEOHead({
     updateTwitterTag("twitter:card", "summary_large_image");
     updateTwitterTag("twitter:title", title);
     updateTwitterTag("twitter:description", description);
-    updateTwitterTag("twitter:image", ogImage.startsWith('http') ? ogImage : `https://deweygolfcarts.com${ogImage}`);
-    updateTwitterTag("twitter:site", "@deweygolfcarts");
-    updateTwitterTag("twitter:creator", "@deweygolfcarts");
+    updateTwitterTag("twitter:image", ogImage.startsWith('http') ? ogImage : `https://fenwickgolfcarts.com${ogImage}`);
+    updateTwitterTag("twitter:site", "@fenwickgolfcarts");
+    updateTwitterTag("twitter:creator", "@fenwickgolfcarts");
 
     // Structured Data (JSON-LD)
     if (townName) {
       const structuredData = {
         "@context": "https://schema.org",
         "@type": "LocalBusiness",
-        "name": `Dewey Golf Carts - ${townName}`,
+        "name": `Fenwick Golf Carts - ${townName}`,
         "description": description,
         "address": {
           "@type": "PostalAddress",
@@ -180,16 +180,16 @@ export default function SEOHead({
           "addressCountry": "US"
         },
         "telephone": "1-844-844-6638",
-        "email": "info@deweygolfcarts.com",
+        "email": "info@fenwickgolfcarts.com",
         "url": canonicalUrl,
-        "logo": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
-        "image": `https://deweygolfcarts.com${ogImage}`,
+        "logo": "https://fenwickgolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+        "image": `https://fenwickgolfcarts.com${ogImage}`,
         "serviceArea": {
           "@type": "GeoCircle",
           "geoMidpoint": {
             "@type": "GeoCoordinates",
-            "latitude": "39.1612",
-            "longitude": "-75.5264"
+            "latitude": "38.4604",
+            "longitude": "-75.0535"
           },
           "geoRadius": "50000"
         },
@@ -243,8 +243,9 @@ export default function SEOHead({
         },
         "priceRange": "$$",
         "sameAs": [
-          "https://www.facebook.com/delawaregolfcarts/",
-          "https://www.pinterest.com/delawaregolfcarts/"
+          "https://www.facebook.com/fenwickgolfcarts/",
+          "https://www.instagram.com/fenwickgolfcarts/",
+          "https://twitter.com/fenwickgolfcarts/"
         ]
       };
 

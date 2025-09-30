@@ -1,5 +1,5 @@
-// Dewey Golf Carts - Professional Showroom Background Images
-// 12 new professional Dewey Golf Carts showroom images with branded representative
+// Fenwick Golf Carts - Professional Showroom Background Images
+// 12 new professional Fenwick Golf Carts showroom images with branded representative
 
 import image1 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS_1759168704571.png";
 import image2 from "@assets/DEWEY BEACH GOLF CARTS - DEWEY GOLF CARTS - LSV-NEV-UTV-ATV-MSV-PTV-MSV-GOLF CARTS 2_1759168704571.png";
@@ -31,22 +31,22 @@ export const backgroundImages = [
 
 // Page-specific background image assignments for consistency
 export const pageBackgrounds = {
-  home: image1,           // Dewey Beach Golf Carts main showroom with representative
-  inventory: image4,      // Dewey Golf Carts professional showroom display
-  rentals: image5,        // Dewey Golf Carts coastal showroom view
-  services: image6,       // Dewey Golf Carts service-focused interior
-  about: image7,          // Dewey Golf Carts welcoming showroom
-  contact: image8,        // Dewey Golf Carts customer service area
-  showroom: image9,       // Dewey Golf Carts premium showroom experience
-  denago: image10,        // Dewey Golf Carts with professional atmosphere
-  evolution: image11,     // Dewey Golf Carts upscale interior
-  vehicle: image12,       // Dewey Golf Carts individual vehicle display
-  vehicleDetail: image2,  // Dewey Beach Golf Carts premium showcase
-  counties: image3,       // Dewey Beach Golf Carts for county pages
-  locations: image7,      // Dewey Golf Carts for location pages
-  financing: image8,      // Dewey Golf Carts for financing page
-  ecoimpact: image9,      // Dewey Golf Carts for eco page
-  default: image1,        // Dewey Beach Golf Carts main showroom as fallback
+  home: image1,           // Fenwick Golf Carts main showroom with representative
+  inventory: image4,      // Fenwick Golf Carts professional showroom display
+  rentals: image5,        // Fenwick Golf Carts coastal showroom view
+  services: image6,       // Fenwick Golf Carts service-focused interior
+  about: image7,          // Fenwick Golf Carts welcoming showroom
+  contact: image8,        // Fenwick Golf Carts customer service area
+  showroom: image9,       // Fenwick Golf Carts premium showroom experience
+  denago: image10,        // Fenwick Golf Carts with professional atmosphere
+  evolution: image11,     // Fenwick Golf Carts upscale interior
+  vehicle: image12,       // Fenwick Golf Carts individual vehicle display
+  vehicleDetail: image2,  // Fenwick Golf Carts premium showcase
+  counties: image3,       // Fenwick Golf Carts for county pages
+  locations: image7,      // Fenwick Golf Carts for location pages
+  financing: image8,      // Fenwick Golf Carts for financing page
+  ecoimpact: image9,      // Fenwick Golf Carts for eco page
+  default: image1,        // Fenwick Golf Carts main showroom as fallback
 };
 
 // Function to get background image for a specific page
