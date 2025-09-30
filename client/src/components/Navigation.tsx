@@ -37,14 +37,14 @@ export default function Navigation() {
             <div className="rounded-lg">
               <img 
                 src="/attached_assets/DEWEY GOLF CARTS_1759158944726.png" 
-                alt="Dewey Golf Carts Logo" 
+                alt="Fenwick Golf Carts Logo" 
                 className="h-36 w-36 object-contain"
               />
             </div>
             <Link href="/">
               <div className="cursor-pointer">
                 <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
-                  DEWEY<br />
+                  FENWICK<br />
                   GOLF CARTS
                 </div>
               </div>
