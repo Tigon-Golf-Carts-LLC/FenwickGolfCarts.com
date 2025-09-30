@@ -15,21 +15,21 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Dewey Golf Carts",
-  "alternateName": "DGC",
+  "name": "Fenwick Golf Carts",
+  "alternateName": "FGC",
   "description": "Premier golf cart dealer in Sussex County, Delaware specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
-  "url": "https://deweygolfcarts.com",
-  "logo": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+  "url": "https://fenwickgolfcarts.com",
+  "logo": "https://fenwickgolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
   "image": [
-    "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png"
+    "https://fenwickgolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png"
   ],
   "telephone": "1-844-844-6638",
-  "email": "info@deweygolfcarts.com",
+  "email": "info@fenwickgolfcarts.com",
   "address": {
     "@type": "PostalAddress",
     "addressRegion": "DE",
     "addressCountry": "US",
-    "addressLocality": "Sussex County"
+    "addressLocality": "Fenwick Island"
   },
   "areaServed": {
     "@type": "State",
@@ -39,8 +39,8 @@ export const generateOrganizationSchema = () => ({
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 38.6928,
-      "longitude": -75.0713
+      "latitude": 38.4604,
+      "longitude": -75.0535
     },
     "geoRadius": "50000"
   },
@@ -49,8 +49,8 @@ export const generateOrganizationSchema = () => ({
   "slogan": "Professional golf cart services delivered to your town",
   "brand": ["DENAGO", "EVOLUTION"],
   "sameAs": [
-    "https://www.facebook.com/carbongolfcarts",
-    "https://www.instagram.com/carbongolfcarts"
+    "https://www.facebook.com/fenwickgolfcarts",
+    "https://www.instagram.com/fenwickgolfcarts"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -84,35 +84,36 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://deweygolfcarts.com/#localbusiness",
-  "name": "Dewey Golf Carts",
+  "@id": "https://fenwickgolfcarts.com/#localbusiness",
+  "name": "Fenwick Golf Carts",
   "description": "Premier golf cart dealer serving all 25 Sussex County municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://deweygolfcarts.com",
+  "url": "https://fenwickgolfcarts.com",
   "telephone": "1-844-844-6638",
-  "email": "info@deweygolfcarts.com",
+  "email": "info@fenwickgolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
   "paymentAccepted": "Cash, Credit Card, Financing",
   "openingHours": [
-    "Mo-Fr 09:00-17:00",
-    "Sa 09:00-17:00"
+    "Mo-Fr 09:00-18:00",
+    "Sa 09:00-17:00",
+    "Su 12:00-17:00"
   ],
   "address": {
     "@type": "PostalAddress",
     "addressRegion": "DE",
     "addressCountry": "US",
-    "addressLocality": "Sussex County"
+    "addressLocality": "Fenwick Island"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 38.6928,
-    "longitude": -75.0713
+    "latitude": 38.4604,
+    "longitude": -75.0535
   },
   "areaServed": [
-    "Bethany Beach", "Bethel", "Blades", "Bridgeville", "Dagsboro", "Delmar",
-    "Dewey Beach", "Ellendale", "Fenwick Island", "Frankford", "Georgetown", "Greenwood",
-    "Henlopen Acres", "Laurel", "Lewes", "Milford", "Millsboro", "Millville",
-    "Milton", "Ocean View", "Rehoboth Beach", "Seaford", "Selbyville", "Slaughter Beach", "South Bethany"
+    "Fenwick Island", "Bethany Beach", "South Bethany", "Ocean View", "Rehoboth Beach", "Dewey Beach",
+    "Selbyville", "Frankford", "Dagsboro", "Millville", "Bethel", "Blades", "Bridgeville", 
+    "Delmar", "Ellendale", "Georgetown", "Greenwood", "Henlopen Acres", "Laurel", "Lewes", 
+    "Milford", "Millsboro", "Milton", "Seaford", "Slaughter Beach"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -141,21 +142,21 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://deweygolfcarts.com/#website",
-  "name": "Dewey Golf Carts",
-  "description": "Official website for Dewey Golf Carts - Sussex County Delaware's premier electric golf cart dealer",
-  "url": "https://deweygolfcarts.com",
+  "@id": "https://fenwickgolfcarts.com/#website",
+  "name": "Fenwick Golf Carts",
+  "description": "Official website for Fenwick Golf Carts - Sussex County Delaware's premier electric golf cart dealer",
+  "url": "https://fenwickgolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://deweygolfcarts.com/inventory?search={search_term_string}"
+      "urlTemplate": "https://fenwickgolfcarts.com/inventory?search={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Dewey Golf Carts"
+    "name": "Fenwick Golf Carts"
   }
 });
 
@@ -173,7 +174,7 @@ export const generateBreadcrumbSchema = (items: Array<{name: string, url: string
 export const generateProductSchema = (vehicle: any) => ({
   "@context": "https://schema.org",
   "@type": "Product",
-  "@id": `https://deweygolfcarts.com/vehicles/${vehicle.id}#product`,
+  "@id": `https://fenwickgolfcarts.com/vehicles/${vehicle.id}#product`,
   "name": vehicle.name,
   "description": vehicle.description,
   "brand": {
@@ -181,7 +182,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "name": vehicle.brand
   },
   "category": vehicle.category,
-  "image": vehicle.images?.map((img: string) => `https://deweygolfcarts.com${img}`) || [],
+  "image": vehicle.images?.map((img: string) => `https://fenwickgolfcarts.com${img}`) || [],
   "offers": {
     "@type": "Offer",
     "price": vehicle.price,
@@ -189,11 +190,11 @@ export const generateProductSchema = (vehicle: any) => ({
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
-      "name": "Dewey Golf Carts",
+      "name": "Fenwick Golf Carts",
       "telephone": "1-844-844-6638",
-      "email": "info@deweygolfcarts.com"
+      "email": "info@fenwickgolfcarts.com"
     },
-    "url": `https://deweygolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://fenwickgolfcarts.com/vehicles/${vehicle.id}`
   },
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -237,7 +238,7 @@ export const generateServiceSchema = () => ({
   "description": "Comprehensive golf cart sales, service, repair, and rental services in Sussex County, Delaware",
   "provider": {
     "@type": "LocalBusiness",
-    "name": "Dewey Golf Carts"
+    "name": "Fenwick Golf Carts"
   },
   "areaServed": {
     "@type": "State",
@@ -294,24 +295,24 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
       "@type": "Product",
       "name": vehicle.name,
       "brand": vehicle.brand,
-      "image": vehicle.images?.[0] ? `https://deweygolfcarts.com${vehicle.images[0]}` : undefined
+      "image": vehicle.images?.[0] ? `https://fenwickgolfcarts.com${vehicle.images[0]}` : undefined
     },
     "price": vehicle.price,
     "priceCurrency": "USD",
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-    "url": `https://deweygolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://fenwickgolfcarts.com/vehicles/${vehicle.id}`
   }))
 });
 
 export const generateContactPageSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact Dewey Golf Carts",
-  "description": "Get in touch with Dewey Golf Carts for sales, service, rentals, and support",
-  "url": "https://deweygolfcarts.com/contact",
+  "name": "Contact Fenwick Golf Carts",
+  "description": "Get in touch with Fenwick Golf Carts for sales, service, rentals, and support",
+  "url": "https://fenwickgolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Dewey Golf Carts",
+    "name": "Fenwick Golf Carts",
     "contactPoint": [
       {
         "@type": "ContactPoint",
@@ -322,7 +323,7 @@ export const generateContactPageSchema = () => ({
       },
       {
         "@type": "ContactPoint",
-        "email": "info@deweygolfcarts.com",
+        "email": "info@fenwickgolfcarts.com",
         "contactType": "sales",
         "areaServed": "US"
       }
@@ -335,10 +336,10 @@ export const generateTownPageSchema = (townName: string) => ({
   "@type": "WebPage",
   "name": `Golf Carts in ${townName}`,
   "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Sussex County, Delaware`,
-  "url": `https://deweygolfcarts.com/sussex-county/${townName.toLowerCase().replace(/\s+/g, '-')}`,
+  "url": `https://fenwickgolfcarts.com/sussex-county/${townName.toLowerCase().replace(/\s+/g, '-')}`,
   "mainEntity": {
     "@type": "LocalBusiness",
-    "name": "Dewey Golf Carts",
+    "name": "Fenwick Golf Carts",
     "areaServed": {
       "@type": "City",
       "name": townName,
@@ -359,13 +360,13 @@ export const generateTownPageSchema = (townName: string) => ({
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://deweygolfcarts.com"
+        "item": "https://fenwickgolfcarts.com"
       },
       {
         "@type": "ListItem", 
         "position": 2,
         "name": `${townName} Golf Carts`,
-        "item": `https://deweygolfcarts.com/sussex-county/${townName.toLowerCase().replace(/\s+/g, '-')}`
+        "item": `https://fenwickgolfcarts.com/sussex-county/${townName.toLowerCase().replace(/\s+/g, '-')}`
       }
     ]
   }

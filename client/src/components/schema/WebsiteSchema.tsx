@@ -7,8 +7,8 @@ interface WebsiteSchemaProps {
 }
 
 export default function WebsiteSchema({ 
-  url = "https://deweygolfcarts.com",
-  name = "Dewey Golf Carts",
+  url = "https://fenwickgolfcarts.com",
+  name = "Fenwick Golf Carts",
   description = "Premier golf cart dealership in Sussex County, Delaware"
 }: WebsiteSchemaProps) {
   useEffect(() => {
@@ -20,10 +20,10 @@ export default function WebsiteSchema({
       "url": url,
       "publisher": {
         "@type": "Organization",
-        "name": "Dewey Golf Carts",
+        "name": "Fenwick Golf Carts",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://deweygolfcarts.com/logo.png",
+          "url": "https://fenwickgolfcarts.com/logo.png",
           "width": 400,
           "height": 400
         }
@@ -37,9 +37,9 @@ export default function WebsiteSchema({
         "query-input": "required name=search_term_string"
       },
       "sameAs": [
-        "https://www.facebook.com/carbongolfcarts",
-        "https://twitter.com/carbongolfcarts",
-        "https://www.instagram.com/carbongolfcarts"
+        "https://www.facebook.com/fenwickgolfcarts",
+        "https://twitter.com/fenwickgolfcarts",
+        "https://www.instagram.com/fenwickgolfcarts"
       ]
     };
     

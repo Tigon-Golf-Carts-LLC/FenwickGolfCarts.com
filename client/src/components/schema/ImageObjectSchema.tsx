@@ -28,24 +28,24 @@ export default function ImageObjectSchema({
   contentUrl,
   thumbnailUrl,
   caption,
-  copyrightHolder = "Dewey Golf Carts",
-  creditText = "Photo by Dewey Golf Carts",
-  creator = "Dewey Golf Carts",
+  copyrightHolder = "Fenwick Golf Carts",
+  creditText = "Photo by Fenwick Golf Carts",
+  creator = "Fenwick Golf Carts",
   datePublished = new Date().toISOString().split('T')[0],
-  license = "https://deweygolfcarts.com/policies/terms-conditions",
-  acquireLicensePage = "https://deweygolfcarts.com/contact"
+  license = "https://fenwickgolfcarts.com/policies/terms-conditions",
+  acquireLicensePage = "https://fenwickgolfcarts.com/contact"
 }: ImageObjectSchemaProps) {
   useEffect(() => {
     const structuredData = {
       "@context": "https://schema.org",
       "@type": "ImageObject",
-      "url": url.startsWith('http') ? url : `https://deweygolfcarts.com${url}`,
+      "url": url.startsWith('http') ? url : `https://fenwickgolfcarts.com${url}`,
       ...(name && { "name": name }),
       ...(description && { "description": description }),
       ...(width && { "width": width }),
       ...(height && { "height": height }),
       "encodingFormat": encodingFormat,
-      "contentUrl": contentUrl || (url.startsWith('http') ? url : `https://deweygolfcarts.com${url}`),
+      "contentUrl": contentUrl || (url.startsWith('http') ? url : `https://fenwickgolfcarts.com${url}`),
       ...(thumbnailUrl && { "thumbnailUrl": thumbnailUrl }),
       ...(caption && { "caption": caption }),
       "copyrightHolder": {

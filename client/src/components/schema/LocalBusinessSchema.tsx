@@ -24,22 +24,22 @@ interface LocalBusinessSchemaProps {
 }
 
 export default function LocalBusinessSchema({
-  name = "Dewey Golf Carts",
+  name = "Fenwick Golf Carts",
   description = "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
-    streetAddress: "Dewey Beach",
-    addressLocality: "Dewey Beach",
+    streetAddress: "Fenwick Island",
+    addressLocality: "Fenwick Island",
     addressRegion: "DE",
-    postalCode: "19971",
+    postalCode: "19944",
     addressCountry: "US"
   },
   geo = {
-    latitude: "38.6928",
-    longitude: "-75.0713"
+    latitude: "38.4604",
+    longitude: "-75.0535"
   },
   telephone = "1-844-844-6638",
-  email = "info@deweygolfcarts.com",
-  url = "https://deweygolfcarts.com",
+  email = "info@fenwickgolfcarts.com",
+  url = "https://fenwickgolfcarts.com",
   openingHours = [
     "Mo-Fr 09:00-18:00",
     "Sa 09:00-17:00",
@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+        "url": "https://fenwickgolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+        "url": "https://fenwickgolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
         "width": 400,
         "height": 400
       },
@@ -106,9 +106,9 @@ export default function LocalBusinessSchema({
         "name": areaServed
       },
       "sameAs": [
-        "https://www.facebook.com/deweygolfcarts",
-        "https://twitter.com/deweygolfcarts",
-        "https://www.instagram.com/deweygolfcarts"
+        "https://www.facebook.com/fenwickgolfcarts",
+        "https://twitter.com/fenwickgolfcarts",
+        "https://www.instagram.com/fenwickgolfcarts"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

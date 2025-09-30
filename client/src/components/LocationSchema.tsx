@@ -19,13 +19,13 @@ export default function LocationSchema({
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Dewey Golf Carts - ${municipalityName} ${municipalityType}`,
+      "name": `Fenwick Golf Carts - ${municipalityName} ${municipalityType}`,
       "description": `Professional golf cart sales, service, and rentals serving ${municipalityName} ${municipalityType}, Sussex County, Delaware. Premium DENAGO and Evolution electric golf carts available.`,
-      "url": `https://deweygolfcarts.com/sussex-county/${municipalityName.toLowerCase().replace(/\s+/g, '-')}`,
-      "logo": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
-      "image": "https://deweygolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+      "url": `https://fenwickgolfcarts.com/sussex-county/${municipalityName.toLowerCase().replace(/\s+/g, '-')}`,
+      "logo": "https://fenwickgolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
+      "image": "https://fenwickgolfcarts.com/attached_assets/DEWEY GOLF CARTS_1759158944726.png",
       "telephone": "1-844-844-6638",
-      "email": "info@deweygolfcarts.com",
+      "email": "info@fenwickgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": municipalityName,
@@ -97,7 +97,7 @@ export default function LocationSchema({
         "@type": ["LocalBusiness", "RentalCarAgency"],
         "name": `Golf Cart Rentals - ${municipalityName} ${municipalityType}`,
         "description": `Professional golf cart rentals in ${municipalityName} ${municipalityType}, Sussex County, Delaware. Daily, weekly, and monthly rental options available for events, recreation, and personal use.`,
-        "url": `https://deweygolfcarts.com/sussex-county/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-rentals`,
+        "url": `https://fenwickgolfcarts.com/sussex-county/${municipalityName.toLowerCase().replace(/\s+/g, '-')}-rentals`,
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
           "name": `Golf Cart Rental Services in ${municipalityName} ${municipalityType}`,

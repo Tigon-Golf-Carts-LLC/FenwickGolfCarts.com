@@ -15,11 +15,11 @@ interface PersonSchemaProps {
 export default function PersonSchema({
   name,
   jobTitle = "Golf Cart Specialist",
-  description = "Professional golf cart expert at Dewey Golf Carts",
+  description = "Professional golf cart expert at Fenwick Golf Carts",
   email,
   telephone,
   image,
-  worksFor = "Dewey Golf Carts",
+  worksFor = "Fenwick Golf Carts",
   url,
   sameAs = []
 }: PersonSchemaProps) {
@@ -44,7 +44,7 @@ export default function PersonSchema({
       "worksFor": {
         "@type": "Organization",
         "name": worksFor,
-        "url": "https://deweygolfcarts.com"
+        "url": "https://fenwickgolfcarts.com"
       },
       ...(sameAs.length > 0 && { "sameAs": sameAs })
     };

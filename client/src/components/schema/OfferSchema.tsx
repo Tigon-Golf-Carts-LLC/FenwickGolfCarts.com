@@ -34,9 +34,9 @@ export default function OfferSchema({
   validFrom,
   validThrough,
   seller = {
-    name: "Dewey Golf Carts",
+    name: "Fenwick Golf Carts",
     telephone: "1-844-844-6638",
-    email: "info@deweygolfcarts.com"
+    email: "info@fenwickgolfcarts.com"
   },
   eligibleRegion = "Sussex County, DE",
   priceSpecification = []
@@ -63,8 +63,8 @@ export default function OfferSchema({
         ...(seller.email && { "email": seller.email }),
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Atlantic City",
-          "addressRegion": "NJ",
+          "addressLocality": "Fenwick Island",
+          "addressRegion": "DE",
           "addressCountry": "US"
         }
       },
