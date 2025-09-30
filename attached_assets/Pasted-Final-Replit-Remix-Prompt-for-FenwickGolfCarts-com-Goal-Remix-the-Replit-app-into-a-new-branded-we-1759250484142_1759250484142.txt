@@ -1,0 +1,189 @@
+Final Replit Remix Prompt for FenwickGolfCarts.com
+
+Goal:
+Remix the Replit app into a new branded website: FenwickGolfCarts.com, representing Fenwick Golf Carts in Fenwick Island, Delaware. The site will focus on Fenwick Island as the hub, with additional town and city landing pages across Sussex County.
+
+Step 1: Global Rebrand
+
+Replace all existing brand references with Fenwick Golf Carts.
+
+Update <title>, <meta> tags, and all heading levels (<h1>, <h2>, <h3>).
+
+Replace old logos and assets:
+
+/public/images/old-logo.png → /public/images/fenwick-golf-carts-logo.png
+
+/pages/oldbrand/ → /pages/fenwick-golf-carts/
+
+Confirm all imports and routes work with updated names.
+
+Step 2: County & Location Framework
+County Landing Page
+
+URL: /sussex-county-delaware
+
+Title:
+Golf Carts for Sale and Rent in Sussex County, Delaware | Fenwick Golf Carts
+
+Meta Description:
+"Explore golf carts for sale, rentals, and services in Sussex County, Delaware. Serving Fenwick Island, Rehoboth Beach, Bethany Beach, and nearby towns."
+
+Content:
+
+Overview of Sussex County golf carts.
+
+Grid linking to all town pages.
+
+Highlight Fenwick Island as the flagship location.
+
+Cities & Town Pages
+
+Each of the following towns must have a dedicated page:
+
+Town/City	URL Path
+Bethany Beach	/sussex-county/bethany-beach
+Bethel	/sussex-county/bethel
+Blades	/sussex-county/blades
+Bridgeville	/sussex-county/bridgeville
+Dagsboro	/sussex-county/dagsboro
+Delmar	/sussex-county/delmar
+Dewey Beach	/sussex-county/dewey-beach
+Ellendale	/sussex-county/ellendale
+Fenwick Island	/sussex-county/fenwick-island
+Frankford	/sussex-county/frankford
+Georgetown	/sussex-county/georgetown
+Greenwood	/sussex-county/greenwood
+Henlopen Acres	/sussex-county/henlopen-acres
+Laurel	/sussex-county/laurel
+Lewes	/sussex-county/lewes
+Milford	/sussex-county/milford
+Millsboro	/sussex-county/millsboro
+Millville	/sussex-county/millville
+Milton	/sussex-county/milton
+Ocean View	/sussex-county/ocean-view
+Rehoboth Beach	/sussex-county/rehoboth-beach
+Seaford	/sussex-county/seaford
+Selbyville	/sussex-county/selbyville
+Slaughter Beach	/sussex-county/slaughter-beach
+South Bethany	/sussex-county/south-bethany
+Step 3: Page Content Rules
+
+Each page must include:
+
+H1 Example:
+Golf Carts in Fenwick Island, Sussex County, Delaware
+
+Meta Title Example:
+Golf Carts for Sale and Rentals in Fenwick Island, DE | Fenwick Golf Carts
+
+Meta Description Example:
+"Buy, rent, or service golf carts in Fenwick Island, Delaware. Serving Sussex County with premium electric and street-legal golf carts."
+
+Body Content:
+
+Localized intro paragraph.
+
+Links to nearby town pages.
+
+Call-to-action with phone number and contact link.
+
+Step 4: Dynamic JSON for Location Pages
+
+Create locations.json for automated routing:
+
+[
+  { "name": "Bethany Beach", "slug": "bethany-beach" },
+  { "name": "Bethel", "slug": "bethel" },
+  { "name": "Blades", "slug": "blades" },
+  { "name": "Bridgeville", "slug": "bridgeville" },
+  { "name": "Dagsboro", "slug": "dagsboro" },
+  { "name": "Delmar", "slug": "delmar" },
+  { "name": "Dewey Beach", "slug": "dewey-beach" },
+  { "name": "Ellendale", "slug": "ellendale" },
+  { "name": "Fenwick Island", "slug": "fenwick-island" },
+  { "name": "Frankford", "slug": "frankford" },
+  { "name": "Georgetown", "slug": "georgetown" },
+  { "name": "Greenwood", "slug": "greenwood" },
+  { "name": "Henlopen Acres", "slug": "henlopen-acres" },
+  { "name": "Laurel", "slug": "laurel" },
+  { "name": "Lewes", "slug": "lewes" },
+  { "name": "Milford", "slug": "milford" },
+  { "name": "Millsboro", "slug": "millsboro" },
+  { "name": "Millville", "slug": "millville" },
+  { "name": "Milton", "slug": "milton" },
+  { "name": "Ocean View", "slug": "ocean-view" },
+  { "name": "Rehoboth Beach", "slug": "rehoboth-beach" },
+  { "name": "Seaford", "slug": "seaford" },
+  { "name": "Selbyville", "slug": "selbyville" },
+  { "name": "Slaughter Beach", "slug": "slaughter-beach" },
+  { "name": "South Bethany", "slug": "south-bethany" }
+]
+
+Step 5: SEO Automation
+
+Implement metadata automation:
+
+Dynamic Title Rule:
+
+<title>{`${pageH1} | Fenwick Golf Carts`}</title>
+
+
+Dynamic Meta Description Rule:
+"Explore golf carts in [Location]. Call Fenwick Golf Carts today for sales, rentals, and service across Sussex County, Delaware."
+
+OpenGraph & Social:
+
+Pull hero image per location.
+
+Auto-generate og:title, og:description.
+
+Step 6: Navigation
+
+Home
+
+Sussex County (/sussex-county-delaware)
+
+Dropdown: 25 towns
+
+Sales
+
+Rentals
+
+Service
+
+Contact
+
+Step 7: Images
+
+Replace all images with Fenwick Golf Carts branded versions.
+
+File names must be SEO-friendly, e.g.:
+
+fenwick-island-golf-cart.jpg
+
+sussex-county-cart-rentals.png
+
+Alt text:
+
+"Street-legal golf cart in Rehoboth Beach, Delaware"
+
+Step 8: Testing & Deployment
+
+Verify dynamic routing for all 25 towns.
+
+Confirm Lighthouse SEO scores are optimized.
+
+Deploy to Replit with domain FenwickGolfCarts.com.
+
+Example Town Page: Fenwick Island
+
+URL: /sussex-county/fenwick-island
+
+H1: Golf Carts in Fenwick Island, Sussex County, Delaware
+
+Title: Golf Carts for Sale and Rentals in Fenwick Island, DE | Fenwick Golf Carts
+
+Meta Description:
+"Buy, rent, or service golf carts in Fenwick Island, Delaware. Serving Sussex County with premium electric and street-legal golf carts."
+
+This framework ensures Fenwick Golf Carts has a strong local identity in Fenwick Island while also ranking for all major Sussex County towns and cities.
