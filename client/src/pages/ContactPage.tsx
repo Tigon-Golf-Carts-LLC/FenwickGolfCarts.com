@@ -75,7 +75,7 @@ export default function ContactPage() {
     {
       icon: MapPin,
       label: "Fenwick Golf Carts - Main Location",
-      value: "Coastal Highway, Fenwick Island, DE 19944",
+      value: "38876 Bennett Ave, Selbyville, DE 19975",
       phone: "1-844-844-6638",
     },
     {

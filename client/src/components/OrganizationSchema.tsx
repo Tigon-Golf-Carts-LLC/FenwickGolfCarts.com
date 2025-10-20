@@ -18,16 +18,16 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       "email": "info@fenwickgolfcarts.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Fenwick Island",
-        "addressLocality": "Fenwick Island",
+        "streetAddress": "38876 Bennett Ave",
+        "addressLocality": "Selbyville",
         "addressRegion": "DE",
-        "postalCode": "19944",
+        "postalCode": "19975",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "38.4604",
-        "longitude": "-75.0535"
+        "latitude": "38.4582",
+        "longitude": "-75.2235"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",
