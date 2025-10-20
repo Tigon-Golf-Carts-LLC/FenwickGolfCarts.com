@@ -30,51 +30,51 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2008", event: "Lackawanna County Golf Carts founded in Scranton" },
+    { year: "2008", event: "Fenwick Golf Carts founded in Fenwick Island" },
     { year: "2010", event: "Became authorized EVOLUTION dealer" },
-    { year: "2013", event: "Expanded to serve all Lackawanna County municipalities" },
+    { year: "2013", event: "Expanded to serve all Sussex County Delaware municipalities" },
     { year: "2016", event: "Added DENAGO to our brand portfolio" },
-    { year: "2019", event: "Opened service center in Dunmore" },
-    { year: "2024", event: "Reached 750+ satisfied customers across Pennsylvania" }
+    { year: "2019", event: "Opened flagship showroom on Coastal Highway" },
+    { year: "2024", event: "Reached 750+ satisfied customers across Delaware's coastal communities" }
   ];
 
   return (
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Lackawanna County Golf Carts - Premier Golf Cart Dealership Since 2008"
-        description="Learn about Lackawanna County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service."
-        keywords="about Lackawanna County Golf Carts, golf cart dealership Pennsylvania, Denago Evolution dealer, golf cart service team"
-        canonicalUrl="https://lackawannagolfcarts.com/about"
+        title="About Fenwick Golf Carts - Fenwick Island Delaware's Premier Golf Cart Dealership Since 2008"
+        description="Learn about Fenwick Golf Carts, Fenwick Island Delaware's premier coastal golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer serving Sussex County."
+        keywords="about Fenwick Golf Carts, golf cart dealership Fenwick Island, Delaware coastal golf carts, Denago Evolution dealer, Sussex County golf carts"
+        canonicalUrl="https://fenwickgolfcarts.com/about"
       />
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Lackawanna County Golf Carts",
-          description: "Learn about Lackawanna County Golf Carts, Pennsylvania's premier golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer with comprehensive service.",
-          url: "https://lackawannagolfcarts.com/about",
+          title: "About Fenwick Golf Carts",
+          description: "Learn about Fenwick Golf Carts, Fenwick Island Delaware's premier coastal golf cart dealership since 2008. Expert team, authorized Denago and Evolution dealer serving Sussex County.",
+          url: "https://fenwickgolfcarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://lackawannagolfcarts.com/" },
-            { name: "About", url: "https://lackawannagolfcarts.com/about" }
+            { name: "Home", url: "https://fenwickgolfcarts.com/" },
+            { name: "About", url: "https://fenwickgolfcarts.com/about" }
           ],
           people: [
             {
               name: "Mike Johnson",
               jobTitle: "General Manager",
               description: "Leading our team with passion for customer service and golf cart expertise with 15+ years experience",
-              image: "/attached_assets/Lackawanna County Golf Carts_1753806477719.png"
+              image: "/attached_assets/fenwick golf carts (1)_1759256673808.png"
             },
             {
               name: "Sarah Davis",
               jobTitle: "Service Manager", 
               description: "Certified technician ensuring quality service and customer satisfaction with 12+ years experience",
-              image: "/attached_assets/Lackawanna County Golf Carts_1753806477719.png"
+              image: "/attached_assets/fenwick golf carts (1)_1759256673808.png"
             },
             {
               name: "Tom Wilson",
               jobTitle: "Sales Director",
               description: "Helping customers find the perfect golf cart for their needs with 10+ years experience",
-              image: "/attached_assets/Lackawanna County Golf Carts_1753806477719.png"
+              image: "/attached_assets/fenwick golf carts (1)_1759256673808.png"
             }
           ]
         }}
@@ -84,12 +84,12 @@ export default function AboutPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("about")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            About Lackawanna County Golf Carts
+            About Fenwick Golf Carts
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Since 2008, we've been Lackawanna County's premier destination for premium golf carts, 
-            exceptional service, and unmatched customer care. Serving all 39 municipalities 
-            across northeastern Pennsylvania with pride and professionalism.
+            Since 2008, we've been Fenwick Island's premier destination for premium golf carts, 
+            exceptional service, and unmatched customer care. Serving all 25 municipalities 
+            across Sussex County Delaware's beautiful coastal resort communities with pride and professionalism.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -109,22 +109,21 @@ export default function AboutPage() {
             <div>
               <h2 className="text-4xl font-bold mb-6 text-gray-900">Our Story</h2>
               <p className="text-lg text-gray-600 mb-6">
-                Founded in 2008 in Lackawanna County, Pennsylvania, Lackawanna County Golf Carts began with a simple mission: 
-                to provide high-quality golf carts and exceptional service to customers throughout northeastern Pennsylvania.
+                Founded in 2008 in Fenwick Island, Delaware, Fenwick Golf Carts began with a simple mission: 
+                to provide high-quality golf carts and exceptional service to customers throughout Delaware's coastal resort communities.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Lackawanna County is home to the vibrant city of Scranton, along with thriving communities like 
-                Dunmore, Carbondale, and Clarks Summit. Our location in the heart of northeastern Pennsylvania drives our commitment to excellence 
-                and serves the outdoor recreation and residential communities throughout the area.
+                Fenwick Island is a beautiful coastal resort town in Sussex County, Delaware, along with thriving beach communities like 
+                Bethany Beach, Rehoboth Beach, and Ocean View. Our flagship location on Coastal Highway in Fenwick Island drives our commitment to excellence 
+                and serves the beach recreation and residential communities throughout Delaware's pristine coastline.
               </p>
               <p className="text-lg text-gray-600 mb-6">
-                Our county is known for its rich history and scenic beauty, home to numerous parks and thriving 
-                business communities. This tradition of excellence continues in our approach to golf cart sales and service, where we 
-                combine cutting-edge technology with personalized customer care.
+                Sussex County is known for its stunning beaches, scenic beauty, and vibrant resort atmosphere. This tradition of excellence continues in our approach to golf cart sales and service, where we 
+                combine cutting-edge technology with personalized coastal community care.
               </p>
               <p className="text-lg text-gray-600 mb-8">
-                Today, we're proud to serve the diverse communities across Lackawanna County's 39 municipalities, from Scranton 
-                to Carbondale, from Dunmore to Archbald, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
+                Today, we're proud to serve all 25 communities across Sussex County Delaware, from Fenwick Island 
+                to Rehoboth Beach, from Bethany Beach to Lewes, as authorized dealers for EVOLUTION and DENAGO electric golf carts.
               </p>
               <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
                 Learn More About Our Services
@@ -142,8 +141,8 @@ export default function AboutPage() {
                     <div className="text-gray-700">Years Experience</div>
                   </div>
                   <div>
-                    <div className="text-4xl font-bold text-theme-orange mb-2">39</div>
-                    <div className="text-gray-700">Municipalities Served</div>
+                    <div className="text-4xl font-bold text-theme-orange mb-2">25</div>
+                    <div className="text-gray-700">Sussex County Towns</div>
                   </div>
                   <div>
                     <div className="text-4xl font-bold text-theme-orange mb-2">100+</div>
