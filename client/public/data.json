@@ -7,15 +7,15 @@
     "email": "info@fenwickgolfcarts.com",
     "telephone": "1-844-844-6638",
     "address": {
-      "streetAddress": "Fenwick Island",
-      "addressLocality": "Fenwick Island",
+      "streetAddress": "38876 Bennett Ave",
+      "addressLocality": "Selbyville",
       "addressRegion": "DE",
-      "postalCode": "19944",
+      "postalCode": "19975",
       "addressCountry": "US"
     },
     "geo": {
-      "latitude": "38.4604",
-      "longitude": "-75.0535"
+      "latitude": "38.4582",
+      "longitude": "-75.2235"
     }
   },
   "serviceArea": {

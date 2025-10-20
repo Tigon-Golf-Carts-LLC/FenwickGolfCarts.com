@@ -1,4 +1,4 @@
-# Dewey Golf Carts - Geographic SEO Information
+# Fenwick Golf Carts - Geographic SEO Information
 # Complete Location Data for Sussex County Delaware
 # All 25 Municipalities + Extended Coverage
 
@@ -6,16 +6,16 @@
 # PRIMARY BUSINESS LOCATION
 # ============================================
 
-Business Name: Dewey Golf Carts
-Address: Dewey Beach, Delaware 19971
+Business Name: Fenwick Golf Carts
+Address: 38876 Bennett Ave, Selbyville, Delaware 19975
 County: Sussex County
 State: Delaware
 Country: United States
-ZIP Code: 19971
+ZIP Code: 19975
 
 Headquarters Coordinates:
-Latitude: 38.6928
-Longitude: -75.0713
+Latitude: 38.4582
+Longitude: -75.2235
 
 Service Radius: Sussex County Delaware (all 25 municipalities)
 Primary Markets: Beach communities and inland towns
