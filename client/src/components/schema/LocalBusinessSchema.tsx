@@ -27,15 +27,15 @@ export default function LocalBusinessSchema({
   name = "Fenwick Golf Carts",
   description = "Premier golf cart dealership in Sussex County, Delaware specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
-    streetAddress: "38876 Bennett Ave",
-    addressLocality: "Selbyville",
+    streetAddress: "Coastal Highway",
+    addressLocality: "Fenwick Island",
     addressRegion: "DE",
-    postalCode: "19975",
+    postalCode: "19944",
     addressCountry: "US"
   },
   geo = {
-    latitude: "38.4582",
-    longitude: "-75.2235"
+    latitude: "38.4604",
+    longitude: "-75.0535"
   },
   telephone = "1-844-844-6638",
   email = "info@fenwickgolfcarts.com",

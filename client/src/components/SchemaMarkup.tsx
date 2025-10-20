@@ -27,10 +27,10 @@ export const generateOrganizationSchema = () => ({
   "email": "info@fenwickgolfcarts.com",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "38876 Bennett Ave",
-    "addressLocality": "Selbyville",
+    "streetAddress": "Coastal Highway",
+    "addressLocality": "Fenwick Island",
     "addressRegion": "DE",
-    "postalCode": "19975",
+    "postalCode": "19944",
     "addressCountry": "US"
   },
   "areaServed": {
@@ -41,8 +41,8 @@ export const generateOrganizationSchema = () => ({
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 38.4582,
-      "longitude": -75.2235
+      "latitude": 38.4604,
+      "longitude": -75.0535
     },
     "geoRadius": "50000"
   },
@@ -102,16 +102,16 @@ export const generateLocalBusinessSchema = () => ({
   ],
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "38876 Bennett Ave",
-    "addressLocality": "Selbyville",
+    "streetAddress": "Coastal Highway",
+    "addressLocality": "Fenwick Island",
     "addressRegion": "DE",
-    "postalCode": "19975",
+    "postalCode": "19944",
     "addressCountry": "US"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 38.4582,
-    "longitude": -75.2235
+    "latitude": 38.4604,
+    "longitude": -75.0535
   },
   "areaServed": [
     "Fenwick Island", "Bethany Beach", "South Bethany", "Ocean View", "Rehoboth Beach", "Dewey Beach",

@@ -9,15 +9,15 @@ export const BRAND_CONFIG = {
   
   // Location Information
   primaryLocation: {
-    streetAddress: "38876 Bennett Ave",
-    city: "Selbyville",
+    streetAddress: "Coastal Highway",
+    city: "Fenwick Island",
     county: "Sussex County",
     state: "Delaware",
     stateAbbr: "DE",
-    zipCode: "19975",
+    zipCode: "19944",
     coordinates: {
-      lat: 38.4582,
-      lng: -75.2235
+      lat: 38.4604,
+      lng: -75.0535
     }
   },
   

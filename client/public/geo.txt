@@ -7,15 +7,15 @@
 # ============================================
 
 Business Name: Fenwick Golf Carts
-Address: 38876 Bennett Ave, Selbyville, Delaware 19975
+Address: Coastal Highway, Fenwick Island, Delaware 19944
 County: Sussex County
 State: Delaware
 Country: United States
-ZIP Code: 19975
+ZIP Code: 19944
 
 Headquarters Coordinates:
-Latitude: 38.4582
-Longitude: -75.2235
+Latitude: 38.4604
+Longitude: -75.0535
 
 Service Radius: Sussex County Delaware (all 25 municipalities)
 Primary Markets: Beach communities and inland towns
