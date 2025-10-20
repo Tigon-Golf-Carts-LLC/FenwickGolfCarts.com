@@ -1,7 +1,7 @@
-# Dewey Golf Carts - Website Project
+# Fenwick Golf Carts - Website Project
 
 ## Overview
-This project is for Dewey Golf Carts (https://deweygolfcarts.com), Sussex County Delaware's premier golf cart dealership based in Dewey Beach. The platform provides a comprehensive online presence for DENAGO and EVOLUTION electric golf cart sales, rentals, and services throughout all 25 Sussex County municipalities. Key capabilities include complete inventory management, a rental system with location-based services for all Sussex County municipalities, customer inquiry handling, and detailed business information. The business vision is to serve as the central hub for golf cart sales and rentals throughout Sussex County Delaware, from Dewey Beach and Rehoboth Beach to Georgetown and Seaford.
+This project is for Fenwick Golf Carts (https://fenwickgolfcarts.com), Sussex County Delaware's premier golf cart dealership based in Fenwick Island. Fenwick Island is a coastal resort town in Sussex County, Delaware. The platform provides a comprehensive online presence for DENAGO and EVOLUTION electric golf cart sales, rentals, and services throughout all 25 Sussex County municipalities. Key capabilities include complete inventory management, a rental system with location-based services for all Sussex County municipalities, customer inquiry handling, and detailed business information. The business vision is to serve as the central hub for golf cart sales and rentals throughout Sussex County Delaware, with Fenwick Island as the flagship coastal resort location serving Bethany Beach, Rehoboth Beach, Ocean View, and all other Sussex County communities.
 
 ## User Preferences
 I want iterative development. Ask before making major changes.
@@ -37,12 +37,13 @@ I want iterative development. Ask before making major changes.
 
 ## Recent Updates and Achievements
 
-### ✅ Complete Branding Transformation to Dewey Golf Carts (January 2025)
-- **New Brand Identity**: Dewey Golf Carts professional logos, favicons, and showroom imagery
-- **Domain Migration**: Complete transition to deweygolfcarts.com
+### ✅ Complete Branding Transformation to Fenwick Golf Carts (January 2025)
+- **New Brand Identity**: Fenwick Golf Carts professional logos, favicons, and showroom imagery
+- **Domain Migration**: Complete transition to fenwickgolfcarts.com
 - **Analytics Integration**: Google Tag Manager (GTM-T2N8WP43) and Google Analytics (G-QBQMD47G6K)
 - **Professional Photography**: 12 new Sussex County showroom background images implemented
-- **Geographic Focus**: Complete transformation to Sussex County Delaware exclusive focus with 25 municipality pages
+- **Geographic Focus**: Complete transformation to Sussex County Delaware with Fenwick Island as flagship coastal resort location
+- **Fenwick Island Flagship**: Coastal Highway location in Fenwick Island, Delaware (38.4604, -75.0535) emphasized as primary headquarters serving all 25 Sussex County municipalities
 
 ### ✅ Comprehensive SEO & AI Optimization Suite - 23 Files (September 2025)  
 **Core Search Engine Files:**
