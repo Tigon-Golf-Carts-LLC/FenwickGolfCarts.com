@@ -12,8 +12,8 @@ export default function LocationSchema({
   municipalityName, 
   municipalityType, 
   pageType = 'location',
-  latitude = "38.4604",
-  longitude = "-75.0535"
+  latitude = "38.4582",
+  longitude = "-75.2235"
 }: LocationSchemaProps) {
   useEffect(() => {
     const baseStructuredData = {
